@@ -1,0 +1,20 @@
+{
+  "name": "alibabacloud_sts20150401",
+  "package": "alibabacloud-sts20150401",
+  "version": "1.0.0",
+  "title": "مكتبة alibabacloud_sts20150401 للغة APL",
+  "description": "مكتبة alibabacloud_sts20150401 للغة APL. كلمات عربية للغة APL تلف حزمة alibabacloud_sts20150401.",
+  "entry": "alibabacloud_sts20150401_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "alibabacloud-sts20150401"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "alibabacloud_sts20150401"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-alibabacloud_sts20150401"
+}
